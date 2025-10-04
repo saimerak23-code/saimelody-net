@@ -1,0 +1,429 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/obj/Debug/net8.0/scopedcss/projectbundle/saiapi.bundle.scp.css",
+      "PackagePath": "staticwebassets/saiapi.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/css/site.css",
+      "PackagePath": "staticwebassets/css/site.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/favicon.ico",
+      "PackagePath": "staticwebassets/favicon.ico"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/Hourglass.gif",
+      "PackagePath": "staticwebassets/image/Hourglass.gif"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/gc-logo.jpg",
+      "PackagePath": "staticwebassets/image/gc-logo.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/gc-logo1.jpg",
+      "PackagePath": "staticwebassets/image/gc-logo1.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/lotusfeet.jpeg",
+      "PackagePath": "staticwebassets/image/lotusfeet.jpeg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-abhaya06.jpg",
+      "PackagePath": "staticwebassets/image/sai-abhaya06.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-abhaya12.jpg",
+      "PackagePath": "staticwebassets/image/sai-abhaya12.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-beauty1.JPG",
+      "PackagePath": "staticwebassets/image/sai-beauty1.JPG"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-beauty2.JPG",
+      "PackagePath": "staticwebassets/image/sai-beauty2.JPG"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-beauty3.JPG",
+      "PackagePath": "staticwebassets/image/sai-beauty3.JPG"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-bliss.jpg",
+      "PackagePath": "staticwebassets/image/sai-bliss.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-bliss2.JPG",
+      "PackagePath": "staticwebassets/image/sai-bliss2.JPG"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-heaven.JPG",
+      "PackagePath": "staticwebassets/image/sai-heaven.JPG"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-logo.jpg",
+      "PackagePath": "staticwebassets/image/sai-logo.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-sarva.jpg",
+      "PackagePath": "staticwebassets/image/sai-sarva.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-sitting.JPG",
+      "PackagePath": "staticwebassets/image/sai-sitting.JPG"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-speak.jpg",
+      "PackagePath": "staticwebassets/image/sai-speak.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/sai-vibhuthi.jpg",
+      "PackagePath": "staticwebassets/image/sai-vibhuthi.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/saigayathri.jpg",
+      "PackagePath": "staticwebassets/image/saigayathri.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/swami-blessing.jpg",
+      "PackagePath": "staticwebassets/image/swami-blessing.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/swami-bliss.jpg",
+      "PackagePath": "staticwebassets/image/swami-bliss.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/swami-child.png",
+      "PackagePath": "staticwebassets/image/swami-child.png"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/swami-smile.jpg",
+      "PackagePath": "staticwebassets/image/swami-smile.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/swami-smile2.jpg",
+      "PackagePath": "staticwebassets/image/swami-smile2.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/image/swami-standing.jpg",
+      "PackagePath": "staticwebassets/image/swami-standing.jpg"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/js/site.js",
+      "PackagePath": "staticwebassets/js/site.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/cef4cbc0-fba3-4836-944f-ad0ab29f54a2.json",
+      "PackagePath": "staticwebassets/json/cef4cbc0-fba3-4836-944f-ad0ab29f54a2.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/center.json",
+      "PackagePath": "staticwebassets/json/center.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/event.json",
+      "PackagePath": "staticwebassets/json/event.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/events/.json",
+      "PackagePath": "staticwebassets/json/events/.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/events/1123.json",
+      "PackagePath": "staticwebassets/json/events/1123.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/events/5ea38016-d5e9-4849-8d38-646f2c6bda8d.json",
+      "PackagePath": "staticwebassets/json/events/5ea38016-d5e9-4849-8d38-646f2c6bda8d.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/events/cef4cbc0-fba3-4836-944f-ad0ab29f54a2.json",
+      "PackagePath": "staticwebassets/json/events/cef4cbc0-fba3-4836-944f-ad0ab29f54a2.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/events/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6.json",
+      "PackagePath": "staticwebassets/json/events/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/songs/.json",
+      "PackagePath": "staticwebassets/json/songs/.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/songs/cef4cbc0-fba3-4836-944f-ad0ab29f54a2/2025-07-31T05:52:00Z.json",
+      "PackagePath": "staticwebassets/json/songs/cef4cbc0-fba3-4836-944f-ad0ab29f54a2/2025-07-31T05:52:00Z.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/songs/cef4cbc0-fba3-4836-944f-ad0ab29f54a2/9f9d78c3-8dc3-4e9e-8704-cebfa670b7dc.json",
+      "PackagePath": "staticwebassets/json/songs/cef4cbc0-fba3-4836-944f-ad0ab29f54a2/9f9d78c3-8dc3-4e9e-8704-cebfa670b7dc.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/songs/cef4cbc0-fba3-4836-944f-ad0ab29f54a2/cecab570-4d31-402a-81d7-538fe251efde.json",
+      "PackagePath": "staticwebassets/json/songs/cef4cbc0-fba3-4836-944f-ad0ab29f54a2/cecab570-4d31-402a-81d7-538fe251efde.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/songs/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6 eventId=122614ea-77e9-40f9-a738-eb09869f1e5e/.json",
+      "PackagePath": "staticwebassets/json/songs/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6 eventId=122614ea-77e9-40f9-a738-eb09869f1e5e/.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/songs/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6 eventId=64d1dda5-020c-4e0c-b4c7-1b610cf0e168/.json",
+      "PackagePath": "staticwebassets/json/songs/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6 eventId=64d1dda5-020c-4e0c-b4c7-1b610cf0e168/.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/songs/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6/02d99e7d-d6df-4c70-9100-152bd92bac85.json",
+      "PackagePath": "staticwebassets/json/songs/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6/02d99e7d-d6df-4c70-9100-152bd92bac85.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/songs/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6/122614ea-77e9-40f9-a738-eb09869f1e5e.json",
+      "PackagePath": "staticwebassets/json/songs/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6/122614ea-77e9-40f9-a738-eb09869f1e5e.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/json/songs/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6/64d1dda5-020c-4e0c-b4c7-1b610cf0e168.json",
+      "PackagePath": "staticwebassets/json/songs/f4f1f0a7-6ce2-4f36-84b4-bae97ea48df6/64d1dda5-020c-4e0c-b4c7-1b610cf0e168.json"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/LICENSE",
+      "PackagePath": "staticwebassets/lib/bootstrap"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/js/bootstrap.min.js.map"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery-validation/LICENSE.md",
+      "PackagePath": "staticwebassets/lib/jquery-validation/LICENSE.md"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery-validation/dist/additional-methods.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery-validation/dist/additional-methods.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/additional-methods.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery-validation/dist/jquery.validate.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
+      "PackagePath": "staticwebassets/lib/jquery-validation/dist/jquery.validate.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery/LICENSE.txt",
+      "PackagePath": "staticwebassets/lib/jquery/LICENSE.txt"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery/dist/jquery.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery/dist/jquery.min.js",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.js"
+    },
+    {
+      "Id": "/Users/macbookpro/Documents/saiapi/wwwroot/lib/jquery/dist/jquery.min.map",
+      "PackagePath": "staticwebassets/lib/jquery/dist/jquery.min.map"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.saiapi.props",
+      "PackagePath": "build\\saiapi.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.saiapi.props",
+      "PackagePath": "buildMultiTargeting\\saiapi.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.saiapi.props",
+      "PackagePath": "buildTransitive\\saiapi.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.saiapi.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
